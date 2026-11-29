@@ -1,0 +1,7 @@
+name = "hillstreet-ph-auth"
+main = "src/index.ts"
+compatibility_date = "2026-11-29"
+workers_dev = true
+
+[vars]
+SERVICE_NAME = "hillstreet-ph-auth"
